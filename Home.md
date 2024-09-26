@@ -3,7 +3,7 @@
 Este repositorio contiene el código fuente para la aplicación WEB COORDIMATE desarrollada en **React** como parte de la materia de **UX** de la maestría en Ingenieria de Software MISO. La aplicación ha sido diseñada y desarrollada siguiendo el sistema de diseño de Material Design, y está lista para correrse en local.   
 
 ## Correr aplicación en local.  
-[Instrucciones para despliegue en local]() 
+[Instrucciones para despliegue en local](https://github.com/cristhiandp/coordimate_web/wiki/Correr-aplicacion-en-Local) 
 
 ## Pantallas desarrolladas.  
 [Prototipo interactivo en Figma](https://www.figma.com/proto/KmrxOMGrcTNCLcMIZY64PE/Coordimate?node-id=95-620&node-type=frame&t=BgfUZC5Ab5UYl8NZ-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=95%3A620&show-proto-sidebar=1)
