@@ -1,5 +1,10 @@
 # Proyecto UX - Maquetación de Frontend para WEB en React COORDIMATE  
 
+| Nombre  | Correo  | Usuario Git  |
+|---|---|---|
+| Jorge Ivan Puyo  | ji.puyo@uniandes.edu.co  | JorgeIvanPuyo |
+| Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  |  
+
 Este repositorio contiene el código fuente para la aplicación WEB COORDIMATE desarrollada en **React** como parte de la materia de **UX** de la maestría en Ingenieria de Software MISO. La aplicación ha sido diseñada y desarrollada siguiendo el sistema de diseño de Material Design, y está lista para correrse en local.   
 
 ## Correr aplicación en local.  
